@@ -10,7 +10,7 @@ const pad = n => String(n + 1).padStart(2, '0');
 let first = true;
 
 const card = (w, i, h) => `<li><a class="card" href="#/work/${w.slug}">
-  <img src="assets/img/${w.slug}-poster.webp" alt="" width="640" height="360" loading="lazy">
+  <img src="assets/img/${w.slug}-poster.png" alt="" width="640" height="360" loading="lazy">
   <p class="label">${pad(i)}</p><${h}>${w.title}</${h}>
   <p class="meta">${w.tools.join(', ')}, ${w.year}</p></a></li>`;
 
@@ -21,12 +21,12 @@ function detail(w, i) {
       ${w.moods.map((m, k) => `<button class="btn" role="tab" id="t-${m.id}" aria-controls="p-${m.id}" aria-selected="${k === 0}" tabindex="${k ? -1 : 0}" type="button">${m.name}</button>`).join('')}
     </div>
     ${w.moods.map((m, k) => `<div role="tabpanel" id="p-${m.id}" aria-labelledby="t-${m.id}" ${k ? 'hidden' : ''}>
-      <!-- REPLACE: assets/img/lighting-${m.id}.webp -->
-      <img class="media" src="assets/img/lighting-${m.id}.webp" alt="${m.alt}" width="${w.w}" height="${w.h}"></div>`).join('')}`
+      <!-- REPLACE: assets/img/lighting-${m.id}.png -->
+      <img class="media" src="assets/img/lighting-${m.id}.png" alt="${m.alt}" width="${w.w}" height="${w.h}"></div>`).join('')}`
   : `<figure class="media" style="aspect-ratio:${w.w}/${w.h}">
-      <!-- REPLACE: assets/video/${w.slug}.webm and .mp4, poster assets/img/${w.slug}-poster.webp -->
+      <!-- REPLACE: assets/video/${w.slug}.webm and .mp4, poster assets/img/${w.slug}-poster.png -->
       <video data-lazy muted loop playsinline preload="none" width="${w.w}" height="${w.h}"
-        poster="assets/img/${w.slug}-poster.webp" aria-label="${w.title}" aria-describedby="d-${w.slug} f-${w.slug}">
+        poster="assets/img/${w.slug}-poster.png" aria-label="${w.title}" aria-describedby="d-${w.slug} f-${w.slug}">
         <source data-src="assets/video/${w.slug}.webm" type="video/webm">
         <source data-src="assets/video/${w.slug}.mp4" type="video/mp4">
       </video>
