@@ -1,0 +1,38 @@
+/* 4-column mobile, 12-column desktop grid */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gutter);padding-inline:var(--gutter);max-width:1600px;margin-inline:auto}
+.grid>*{grid-column:1/-1}
+.section{padding-block:var(--space) 0}
+.section.rule{margin-top:var(--space);padding-top:1.25rem;border-top:1px solid var(--rule)}
+.section.rule + .section.rule{margin-top:0}
+.span-label{grid-column:1/-1;margin-bottom:1rem}
+@media (min-width:768px){
+  .grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .span-label{grid-column:1/span 3}
+  .span-main{grid-column:4/span 8}
+  .span-full{grid-column:1/-1}
+  .intro{max-width:34ch}
+}
+.site-header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--rule);min-height:var(--hh)}
+.site-header .grid{align-items:center;row-gap:.5rem;padding-block:.5rem}
+.brand{font-weight:700;text-decoration:none;grid-column:1/span 2}
+.tools{grid-column:3/-1;display:flex;gap:.5rem;justify-content:flex-end;flex-wrap:wrap}
+#nav{grid-column:1/-1}
+#nav ul{display:none;flex-direction:column}
+#nav.open ul{display:flex}
+@media (min-width:768px){
+  .brand{grid-column:1/span 3}
+  #nav{grid-column:4/span 4;grid-row:1}
+  #nav ul{display:flex;flex-direction:row;gap:1.5rem}
+  .tools{grid-column:8/-1}
+  .menu-btn{display:none}
+}
+.hero{padding-top:var(--space);row-gap:2rem;align-items:end}
+.hero .intro{grid-column:1/-1}
+@media (min-width:768px){.hero .intro{grid-column:7/span 5}}
+.site-footer{margin-top:calc(var(--space)*1.5);border-top:1px solid var(--rule);padding-block:1.5rem}
+.cards{display:grid;grid-template-columns:1fr;gap:var(--gutter) var(--gutter)}
+@media (min-width:600px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.cards{grid-template-columns:repeat(3,1fr)}.span-main.cards{grid-template-columns:repeat(2,1fr)}}
+.detail{padding-top:var(--space)}
+.detail-cols{row-gap:2rem}
+@media (min-width:768px){.detail-media{grid-column:1/span 8}.detail-side{grid-column:9/span 4}}

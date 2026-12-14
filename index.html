@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[YOUR NAME] — 3D Animator &amp; Modeler</title>
+<meta name="description" content="Portfolio of [YOUR NAME], 3D animator and modeler: kinetic typography, motion backdrops, animated UI cards, lighting studies and product reveals.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="[YOUR NAME] — 3D Animator &amp; Modeler">
+<meta property="og:description" content="3D animation and modeling portfolio.">
+<meta property="og:type" content="website">
+<!-- REPLACE: 1200x630 image, and set an absolute URL once deployed -->
+<meta property="og:image" content="assets/img/og.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230030d0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="grid">
+    <a class="brand" href="#/">[YOUR NAME]</a>
+    <div class="tools">
+      <button class="btn" id="theme-toggle" type="button" aria-pressed="false">Dark theme</button>
+      <button class="btn" id="motion-toggle" type="button" aria-pressed="false">Pause animations</button>
+      <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#/" data-nav="home">Home</a></li>
+        <li><a href="#/work" data-nav="work">Work</a></li>
+        <li><a href="#/about" data-nav="about">About</a></li>
+        <li><a href="#/contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- HOME -->
+  <section data-view="home" data-title="Home" aria-labelledby="h-home">
+    <div class="grid hero">
+      <h1 id="h-home" class="hero-title">
+        <span class="line" data-split>Form</span>
+        <span class="line line-2" data-split>in motion.</span>
+      </h1>
+      <p class="intro">[YOUR NAME] is a [3D animator and modeler] making type, light and product films for studios and brands. Based in [CITY], available for [freelance / full-time] work.</p>
+    </div>
+    <div class="grid section">
+      <h2 class="label span-label">Featured work</h2>
+      <ol class="cards span-main" data-cards="featured"></ol>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section data-view="work" data-title="Work" aria-labelledby="h-work" hidden>
+    <div class="grid section">
+      <p class="label span-label">01</p>
+      <div class="span-main">
+        <h1 id="h-work" class="page-title">Work</h1>
+        <p class="intro">Five studies in type, motion, light and product. Open any piece for the clip, tools and a full text description.</p>
+      </div>
+    </div>
+    <div class="grid section"><ol class="cards span-full" data-cards="all"></ol></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section data-view="about" data-title="About" aria-labelledby="h-about" hidden>
+    <div class="grid section">
+      <p class="label span-label">02</p>
+      <div class="span-main">
+        <h1 id="h-about" class="page-title">About</h1>
+        <p class="intro">[Two or three sentences of bio: what you make, how you work, what you are looking for.]</p>
+      </div>
+    </div>
+    <div class="grid section rule">
+      <h2 class="label span-label">Skills</h2>
+      <ul class="plain span-main"><li>Modeling and sculpting</li><li>Rigging and character animation</li><li>Motion design and kinetic type</li><li>Lighting and rendering</li></ul>
+    </div>
+    <div class="grid section rule">
+      <h2 class="label span-label">Software</h2>
+      <ul class="plain span-main"><li>Blender</li><li>Maya</li><li>Cinema 4D</li><li>After Effects</li></ul>
+    </div>
+    <div class="grid section rule">
+      <h2 class="label span-label">Experience</h2>
+      <ol class="plain span-main">
+        <li><strong>[Role], [Studio]</strong><br><span class="muted">[2023–Present]. [One line on what you did.]</span></li>
+        <li><strong>[Role], [Studio]</strong><br><span class="muted">[2021–2023]. [One line on what you did.]</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section data-view="contact" data-title="Contact" aria-labelledby="h-contact" hidden>
+    <div class="grid section">
+      <p class="label span-label">03</p>
+      <div class="span-main">
+        <h1 id="h-contact" class="page-title">Contact</h1>
+        <p class="intro"><a href="mailto:you@example.com">you@example.com</a></p>
+        <ul class="plain">
+          <li><a href="https://www.instagram.com/[handle]" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/[handle]" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.artstation.com/[handle]" rel="noopener">ArtStation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid section rule">
+      <h2 class="label span-label">Send a message</h2>
+      <!-- No backend: opens the visitor's mail app. To use Formspree instead, set action="https://formspree.io/f/[ID]" and remove enctype. -->
+      <form class="span-main" id="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain" novalidate>
+        <div class="field"><label for="f-name">Name</label>
+          <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name">
+          <p class="error" id="e-name" hidden>Enter your name.</p></div>
+        <div class="field"><label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+          <p class="error" id="e-email" hidden>Enter an email address like name@example.com.</p></div>
+        <div class="field"><label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="6" required aria-describedby="e-msg"></textarea>
+          <p class="error" id="e-msg" hidden>Write a message.</p></div>
+        <button class="btn btn-solid" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DETAIL (filled by js/router.js) -->
+  <section data-view="detail" id="detail" hidden></section>
+</main>
+
+<footer class="site-footer"><div class="grid">
+  <p class="span-label">© <span id="yr">2026</span> [YOUR NAME]</p>
+  <p class="span-main muted">Set in Inter. Built with HTML, CSS and JavaScript.</p>
+</div></footer>
+
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+<noscript><p style="padding:1rem">This portfolio needs JavaScript to show its pages.</p></noscript>
+</body>
+</html>

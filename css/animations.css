@@ -1,0 +1,19 @@
+/* Only transform + opacity are animated. Weight shifts are omitted on purpose (they trigger layout). */
+.hero-title .line{display:block;--p:0}
+.hero-title .line-2{transform:translateX(calc(var(--p)*-10vw))}   /* scroll-linked drift */
+.hero-title .w{display:inline-block;white-space:nowrap}
+.hero-title .l{display:inline-block;opacity:0;transform:translateY(60%);animation:rise var(--dur) var(--ease) forwards;animation-delay:calc(var(--i)*40ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+main.enter{animation:enter var(--dur-s) var(--ease)}
+::view-transition-old(root){animation:var(--dur-s) var(--ease) both fade-out}
+::view-transition-new(root){animation:var(--dur-s) var(--ease) both enter}
+@keyframes fade-out{to{opacity:0}}
+/* Global pause (button, or reduced-motion default) */
+:root[data-motion="paused"] *,:root[data-motion="paused"] *::before{animation:none!important;transition:none!important}
+:root[data-motion="paused"] .hero-title .l{opacity:1;transform:none}
+:root[data-motion="paused"] .hero-title .line-2{transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before{animation:none!important;transition:none!important}
+  .hero-title .l{opacity:1;transform:none}.hero-title .line-2{transform:none}
+}
