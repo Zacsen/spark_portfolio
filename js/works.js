@@ -25,7 +25,7 @@ export const works = [
     slug: 'lighting-moods', kind: 'moods', w: 1600, h: 900, year: 2024, tools: ['Blender', 'Photoshop'],
     title: 'Lighting Moods', desc: 'One scene, three lighting setups. Switch between them to compare.',
     moods: [
-      { id: 'warm', name: 'Golden hour', alt: '[Describe the scene lit by low warm light.]' },
+      { id: 'warm', name: 'Golden Hour', alt: '[Describe the scene lit by low warm light.]' },
       { id: 'cool', name: 'Overcast', alt: '[Describe the same scene under soft cool light.]' },
       { id: 'night', name: 'Night', alt: '[Describe the same scene lit by practical lights.]' }
     ]
