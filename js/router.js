@@ -94,6 +94,10 @@ async function route() {
 export function initRouter() {
   $('[data-cards=featured]').innerHTML = works.slice(0, 3).map((w, i) => card(w, i, 'h3')).join('');
   $('[data-cards=all]').innerHTML = works.map((w, i) => card(w, i, 'h2')).join('');
-  let n = 0; document.querySelectorAll('[data-split]').forEach(el => { n = splitText(el, n); });
+  let n = 0;
+    document.querySelectorAll('[data-split]').forEach(el => {
+      if (!el.closest('.hero-title')) n = 0;
+      n = splitText(el, n);
+    });
   addEventListener('hashchange', route); route();
 }
