@@ -1,24 +1,24 @@
 // Content data. Edit text here. Media paths are relative (GitHub Pages project sites).
 // Swap files in assets/video/<slug>.webm|.mp4 and assets/img/<slug>-poster.webp
-const clip = (slug, o) => ({ slug, kind: 'video', w: 1920, h: 1080, duration: '13 s', ...o });
+const clip = (slug, o) => ({ slug, kind: 'video', w: 1920, h: 1080, ...o });
 
 export const works = [
   clip('kinetic-typography', {
     title: 'Kinetic Typography', year: 2026, tools: ['Blender'],
     desc: 'Animated type pieces where letterforms stretch, rotate and settle into place.',
-    alt: '[Write: one-sentence summary of the clip.]',
+    alt: 'This kinetic typography clip uses bold, high-contrast black-and-white visuals paired with subtle pops of color and flowing wavy backgrounds to deliver an inclusive three-part message',
     steps: ['[0–3 s: what appears first.]', '[3–8 s: what changes.]', '[8–13 s: how it ends and loops.]']
   }),
   clip('motion-grid-loop', {
     title: 'Motion Grid Backdrop Loop', year: 2026, tools: ['Blender'],
     desc: 'A seamless looping grid background, built to sit behind interface and title work.',
-    alt: '[Write: one-sentence summary of the clip.]',
+    alt: 'This motion grid backdrop loop features a dynamic grid pattern that moves and transforms seamlessly, creating a visually engaging background for interface and title work.',
     steps: ['[0–4 s: grid state.]', '[4–9 s: motion.]', '[9–13 s: return to the first frame.]']
   }),
   clip('animated-info-cards', {
     title: 'Animated Info Cards', year: 2026, tools: ['Blender', ],
     desc: 'UI-style cards that build, update and reorder as their information changes.',
-    alt: '[Write: one-sentence summary of the clip.]',
+    alt: 'This 3D motion-graphics clip showcases the SPARK initiative (Strengthening the Philippine Workforce through Adaptive and Responsive Digital Knowledge), highlighting its background and progress through a rotating carousel of information cards floating around a smartphone:',
     steps: ['[0–4 s: cards enter.]', '[4–9 s: data updates.]', '[9–13 s: cards exit.]']
   }),
   {
@@ -33,7 +33,7 @@ export const works = [
   clip('product-reveal', {
     title: 'Product Reveal', year: 2026, tools: ['Blender', 'After Effects'],
     desc: 'A cinematic reveal of a product, from silhouette to full-light hero shot.',
-    alt: '[Write: one-sentence summary of the clip.]',
+    alt: 'This 3D product animation showcases a chilled, condensation-covered beverage can decorated with citrus and mint illustrations, set against a warm peach backdrop',
     steps: ['[0–4 s: dark opening.]', '[4–9 s: camera move and light sweep.]', '[9–13 s: hero shot and loop point.]']
   })
 ];
