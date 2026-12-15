@@ -35,3 +35,5 @@ dl.facts dd{margin:0}
 .software li{display:flex;align-items:center;gap:.9rem;padding:.75rem 0;font-weight:500}
 .software img{width:40px;height:40px;flex:none;object-fit:contain}
 @media (min-width:600px){.skills{grid-template-columns:repeat(2,1fr)}}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;padding:0}
+.icon-btn svg{width:20px;height:20px;display:block}
