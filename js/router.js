@@ -4,7 +4,7 @@ import { transition } from './transitions.js';
 import { splitText } from './kinetic-type.js';
 import { initMedia } from './media-controls.js';
 
-const SITE = '[YOUR NAME]';
+const SITE = 'Zacsen';
 const $ = (s, r = document) => r.querySelector(s);
 const pad = n => String(n + 1).padStart(2, '0');
 let first = true;
