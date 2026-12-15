@@ -37,3 +37,6 @@ dl.facts dd{margin:0}
 @media (min-width:600px){.skills{grid-template-columns:repeat(2,1fr)}}
 .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;padding:0}
 .icon-btn svg{width:20px;height:20px;display:block}
+@media (min-width:768px){
+  .icon-btn.menu-btn{display:none}
+}
